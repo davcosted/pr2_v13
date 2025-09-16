@@ -1,0 +1,5 @@
+﻿  pract2_suvorov_v13.cpp
+C:\Users\st310-08\Documents\pract2_suvorov_v13\pract2_suvorov_v13\pract2_suvorov_v13.cpp(46,26): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\st310-08\Documents\pract2_suvorov_v13\pract2_suvorov_v13\pract2_suvorov_v13.cpp(46,62): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\st310-08\Documents\pract2_suvorov_v13\pract2_suvorov_v13\pract2_suvorov_v13.cpp(46,130): warning C4305: инициализация: усечение из "double" в "float"
+  pract2_suvorov_v13.vcxproj -> C:\Users\st310-08\Documents\pract2_suvorov_v13\x64\Debug\pract2_suvorov_v13.exe
